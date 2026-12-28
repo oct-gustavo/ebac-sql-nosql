@@ -1,0 +1,19 @@
+// 2.1. Livros não publicados com menos de 300 páginas.
+db.books.countDocuments(
+    { status: { $ne: "PUBLISH" }, pageCount: { $lt: 300 } }
+);
+
+// 2.2. Títulos com MongoDB e SQL Server ao mesmo tempo.
+db.books.countDocuments(
+    { $and: [{ title: /MongoDB/i }, { title: /SQL Server/i }] }
+);
+
+// 2.3. ISBN iniciado por 18.
+db.books.countDocuments(
+    { isbn: /^18/ }
+);
+
+// 2.4. Descrições com a palavra Java ou Mobile.
+db.books.countDocuments(
+    { longDescription: /\b(Java|Mobile)\b/i }
+);
