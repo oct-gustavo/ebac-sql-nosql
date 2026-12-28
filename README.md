@@ -2,6 +2,8 @@
 
 O exercício 1 lista os registros e o exercício 2 conta as linhas ou documentos de cada busca. A numeração é a mesma nos dois arquivos de cada pasta.
 
+[Relatório de validação das 14 consultas no MySQL e no MongoDB](Validacao-SQL-NoSQL.md)
+
 ## SQL · MySQL e Sakila
 
 [Consultas](SQL/exercicio_1.sql) · [Contagens](SQL/exercicio_2.sql) · [Exemplos da EBAC](https://github.com/EBAC-QE/ebac-sample-queries)
